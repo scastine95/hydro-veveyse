@@ -1,0 +1,5 @@
+Variant,KGE_cal,KGE_val,NSE_cal,NSE_val,NSElog_cal,NSElog_val,Bias_cal,Bias_val
+"Baseline (2 storages, 1 band)",0.697,0.645,0.489,0.406,-1.104,-1.667,18.472,23.054
++ Elevation bands only (2 bands),0.748,0.689,0.632,0.531,-0.688,-1.18,17.497,22.081
++ FC + GW only (3 storages),0.793,0.761,0.578,0.521,0.228,0.015,0.328,0.033
++ Elevation + FC + GW (combined),0.81,0.788,0.699,0.627,0.422,0.227,-0.023,-0.404
